@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_shared_title_descs",
+  "info": {
+    "displayName": "Title-desc"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

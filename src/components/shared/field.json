@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_shared_fields",
+  "info": {
+    "displayName": "Field"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "placeholder": {
+      "type": "string"
+    },
+    "hint": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

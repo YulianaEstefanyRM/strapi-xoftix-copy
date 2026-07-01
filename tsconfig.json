@@ -1,0 +1,44 @@
+{
+  "compilerOptions": {
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "lib": ["ES2020"],
+    "target": "ES2019",
+    "strict": false,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "incremental": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "noEmitOnError": true,
+    "noImplicitThis": true,
+    "outDir": "dist",
+    "rootDir": "."
+  },
+  "include": [
+    // Incluir archivos raíz
+    "./",
+    // Incluir todos los archivos ts
+    "./**/*.ts",
+    // Incluir todos los archivos js
+    "./**/*.js",
+    // Forzar la inclusión de los archivos JSON de la carpeta src
+    "src/**/*.json"
+  ],
+
+  "exclude": [
+    "node_modules/",
+    "build/",
+    "dist/",
+    ".cache/",
+    ".tmp/",
+    ".strapi/",
+
+    // No incluir archivos del admin en la compilación del servidor
+    "src/admin/",
+    // No incluir archivos de test
+    "**/*.test.*",
+    // No incluir plugins en la compilación del servidor
+    "src/plugins/**"
+  ]
+}

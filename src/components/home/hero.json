@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_home_heroes",
+  "info": {
+    "displayName": "Hero"
+  },
+  "options": {},
+  "attributes": {
+    "badge": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "sub": {
+      "type": "text"
+    },
+    "ctaPrimary": {
+      "type": "string"
+    },
+    "ctaSecondary": {
+      "type": "string"
+    },
+    "stats": {
+      "type": "component",
+      "component": "shared.stat",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

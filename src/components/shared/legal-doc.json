@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_shared_legal_docs",
+  "info": {
+    "displayName": "Legal-doc"
+  },
+  "options": {},
+  "attributes": {
+    "seoTitle": {
+      "type": "string"
+    },
+    "seoDescription": {
+      "type": "text"
+    },
+    "pageTitle": {
+      "type": "string"
+    },
+    "intro": {
+      "type": "blocks"
+    },
+    "crumbName": {
+      "type": "string"
+    },
+    "sections": {
+      "type": "component",
+      "component": "shared.legal-section",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

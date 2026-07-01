@@ -1,0 +1,47 @@
+{
+  "kind": "collectionType",
+  "collectionName": "memberships",
+  "info": {
+    "singularName": "membership",
+    "pluralName": "memberships",
+    "displayName": "Membership",
+    "mainField": "label"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "users_permissions_user": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user",
+      "inversedBy": "memberships"
+    },
+    "tenant": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::tenant.tenant",
+      "inversedBy": "memberships"
+    },
+    "role": {
+      "type": "enumeration",
+      "required": true,
+      "default": "viewer",
+      "enum": [
+        "owner",
+        "editor",
+        "viewer"
+      ]
+    },
+    "label": {
+      "type": "string",
+      "required": false,
+      "pluginOptions": {
+        "content-manager": {
+          "editable": false
+        }
+      }
+    }
+  }
+}
